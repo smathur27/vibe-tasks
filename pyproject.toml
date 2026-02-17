@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibe-tasks"
+version = "0.1.0"
+description = "Simple CLI task manager"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+tasks = "main:cli"
+
+[tool.setuptools]
+py-modules = ["main", "tasks", "storage"]
